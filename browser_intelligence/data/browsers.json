@@ -1,0 +1,114 @@
+{
+  "catalog_version": "1.0",
+  "catalog_date": "2026-12-22",
+  "browsers": [
+    {
+      "id": "chrome",
+      "name": "Google Chrome",
+      "engine": "blink",
+      "platforms": ["Android", "iOS", "Windows", "macOS", "Linux", "ChromeOS"],
+      "privacy": ["Safe Browsing", "Incognito", "Tracking Protection"],
+      "ai": ["Gemini features; version and region dependent"],
+      "evidence": "REPORTED"
+    },
+    {
+      "id": "edge",
+      "name": "Microsoft Edge",
+      "engine": "blink",
+      "platforms": ["Android", "iOS", "Windows", "macOS", "Linux"],
+      "privacy": ["Tracking Prevention", "InPrivate", "SmartScreen"],
+      "ai": ["Copilot integration"],
+      "evidence": "REPORTED"
+    },
+    {
+      "id": "firefox",
+      "name": "Mozilla Firefox",
+      "engine": "gecko",
+      "platforms": ["Android", "iOS", "Windows", "macOS", "Linux"],
+      "privacy": ["Enhanced Tracking Protection", "Private Browsing"],
+      "ai": ["Optional AI features may vary"],
+      "evidence": "REPORTED"
+    },
+    {
+      "id": "safari",
+      "name": "Apple Safari",
+      "engine": "webkit",
+      "platforms": ["iOS", "iPadOS", "macOS"],
+      "privacy": ["Intelligent Tracking Prevention", "Private Browsing"],
+      "ai": ["Operating-system dependent features"],
+      "evidence": "REPORTED"
+    },
+    {
+      "id": "brave",
+      "name": "Brave",
+      "engine": "blink",
+      "platforms": ["Android", "iOS", "Windows", "macOS", "Linux"],
+      "privacy": ["Shields", "Tracker Blocking", "Fingerprinting Protection"],
+      "ai": ["Brave Leo"],
+      "evidence": "REPORTED"
+    },
+    {
+      "id": "opera",
+      "name": "Opera",
+      "engine": "blink",
+      "platforms": ["Android", "iOS", "Windows", "macOS", "Linux"],
+      "privacy": ["Tracker Blocking", "Private Browsing"],
+      "ai": ["Aria"],
+      "evidence": "REPORTED"
+    },
+    {
+      "id": "vivaldi",
+      "name": "Vivaldi",
+      "engine": "blink",
+      "platforms": ["Android", "Windows", "macOS", "Linux"],
+      "privacy": ["Tracker Blocking", "Ad Blocking"],
+      "ai": ["Version dependent"],
+      "evidence": "REPORTED"
+    },
+    {
+      "id": "samsung_internet",
+      "name": "Samsung Internet",
+      "engine": "blink",
+      "platforms": ["Android"],
+      "privacy": ["Smart Anti-Tracking", "Secret Mode"],
+      "ai": ["Device and version dependent"],
+      "evidence": "REPORTED"
+    },
+    {
+      "id": "tor",
+      "name": "Tor Browser",
+      "engine": "gecko",
+      "platforms": ["Android", "Windows", "macOS", "Linux"],
+      "privacy": ["Tor Network", "Anti-Fingerprinting", "Isolation"],
+      "ai": ["No built-in AI feature assumed"],
+      "evidence": "REPORTED"
+    },
+    {
+      "id": "duckduckgo",
+      "name": "DuckDuckGo Browser",
+      "engine": "platform_dependent",
+      "platforms": ["Android", "iOS", "Windows", "macOS"],
+      "privacy": ["Tracker Blocking", "Fire Button"],
+      "ai": ["Duck.ai; availability may vary"],
+      "evidence": "REPORTED"
+    },
+    {
+      "id": "mullvad",
+      "name": "Mullvad Browser",
+      "engine": "gecko",
+      "platforms": ["Windows", "macOS", "Linux"],
+      "privacy": ["Anti-Fingerprinting", "Privacy Defaults"],
+      "ai": ["No built-in AI feature assumed"],
+      "evidence": "REPORTED"
+    },
+    {
+      "id": "librewolf",
+      "name": "LibreWolf",
+      "engine": "gecko",
+      "platforms": ["Windows", "macOS", "Linux"],
+      "privacy": ["Tracking Protection", "Privacy Defaults"],
+      "ai": ["No built-in AI feature assumed"],
+      "evidence": "REPORTED"
+    }
+  ]
+}

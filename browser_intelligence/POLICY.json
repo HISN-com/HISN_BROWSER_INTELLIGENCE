@@ -1,0 +1,11 @@
+{
+  "module": "HISN_BROWSER_INTELLIGENCE",
+  "version": "0.1.0",
+  "local_only": true,
+  "external_connections": false,
+  "automatic_scanning": false,
+  "browser_modification": false,
+  "automatic_execution": false,
+  "core_integration": false,
+  "read_only": true
+}

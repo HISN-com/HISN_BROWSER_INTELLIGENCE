@@ -1,0 +1,8 @@
+{
+  "engines": [
+    {"id": "blink", "name": "Blink", "family": "Chromium"},
+    {"id": "gecko", "name": "Gecko", "family": "Mozilla"},
+    {"id": "webkit", "name": "WebKit", "family": "WebKit"},
+    {"id": "platform_dependent", "name": "Platform dependent", "family": "Multiple"}
+  ]
+}
